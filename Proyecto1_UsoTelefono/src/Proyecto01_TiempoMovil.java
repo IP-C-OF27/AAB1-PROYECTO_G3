@@ -3,7 +3,7 @@ import java.util.Scanner;
 /**
  * Proyecto 1: Control y análisis del tiempo de uso de dispositivos móviles.
  * Registra el uso académico y recreativo durante siete días.
- * @author Felipe
+ * @author Felipe, Valeria, Brithany
  * @version 1.0
  */
 public class Proyecto01_TiempoMovil {
@@ -87,3 +87,63 @@ public class Proyecto01_TiempoMovil {
         }
     }
 }
+
+//**
+/*run:
+CONTROL DEL TIEMPO DE USO DEL CELULAR
+Ingrese la meta recreativa diaria en horas: 4
+
+DIA 1
+Ingrese el tiempo total de uso: 8
+Ingrese el tiempo academico: 4
+Tiempo recreativo: 4,00 horas
+Dentro de la meta
+
+DIA 2
+Ingrese el tiempo total de uso: 10
+Ingrese el tiempo academico: 4
+Tiempo recreativo: 6,00 horas
+Meta superada
+
+DIA 3
+Ingrese el tiempo total de uso: 6,30
+Ingrese el tiempo academico: 4
+Tiempo recreativo: 2,30 horas
+Dentro de la meta
+
+DIA 4
+Ingrese el tiempo total de uso: 4
+Ingrese el tiempo academico: 1
+Tiempo recreativo: 3,00 horas
+Dentro de la meta
+
+DIA 5
+Ingrese el tiempo total de uso: 2
+Ingrese el tiempo academico: 2
+Tiempo recreativo: 0,00 horas
+Dentro de la meta
+
+DIA 6
+Ingrese el tiempo total de uso: 3
+Ingrese el tiempo academico: 2
+Tiempo recreativo: 1,00 horas
+Dentro de la meta
+
+DIA 7
+Ingrese el tiempo total de uso: 5
+Ingrese el tiempo academico: 4
+Tiempo recreativo: 1,00 horas
+Dentro de la meta
+
+--------- INFORME SEMANAL ---------
+Tiempo total: 38,30 horas
+Tiempo academico: 21,00 horas
+Tiempo recreativo: 17,30 horas
+Promedio diario: 5,47 horas
+Dias que superaron la meta: 1
+Dias dentro de la meta: 6
+Porcentaje academico: 54,83%
+Porcentaje recreativo: 45,17%
+Valoracion: Meta cumplida en 6 de los 7 dias.
+BUILD SUCCESSFUL (total time: 3 minutes 1 second)
+*/
